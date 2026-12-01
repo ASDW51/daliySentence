@@ -5,21 +5,21 @@
 数据来自 [金山词霸 · 每日一句](http://open.iciba.com/dsapi/) · 归档正文在 [`sentences/`](sentences/README.md)
 
 <!-- STATS:START -->
-> **累计 1750 条** ｜ 覆盖 **58 个月**（2022/01 – 2026/10） ｜ 每月 1 号自动补齐上月
+> **累计 1795 条** ｜ 覆盖 **59 个月**（2022/01 – 2026/11） ｜ 每月 1 号自动补齐上月
 <!-- STATS:END -->
 
 ## ✨ 最新一句
 
 <!-- LATEST:START -->
-### 2026/10/16
+### 2026/11/30
 
-> Bread tastes better when it is shared.
+> The last leaves fall, making room for the coming snow.
 >
-> 一起分享的面包，格外香甜。
+> 最后的叶子落尽，为将至的雪腾出地方。
 
-[🖼 配图](https://staticedu-wps-cache.iciba.com/image/32ee8fa4eedde07fb04cd170c14773f0.png) · [🎧 朗读](https://staticedu-wps-cache.iciba.com/audio/624e4b322c4983302e21a54baddb3fee.mp3)
+[🖼 配图](https://staticedu-wps-cache.iciba.com/image/f56d8d3c977697491fe781c876f25f9c.png) · [🎧 朗读](https://staticedu-wps-cache.iciba.com/audio/bc93d4f285ff5377b324d4f27d981f9c.mp3)
 
-[查看 2026 年 10 月全部 16 条 →](sentences/2026/10.md)
+[查看 2026 年 11 月全部 30 条 →](sentences/2026/11.md)
 <!-- LATEST:END -->
 
 ## 📚 归档目录
@@ -27,12 +27,12 @@
 <!-- ARCHIVE:START -->
 | 年份 | 月份（点击进入） | 条数 |
 | :---: | :--- | ---: |
-| **2026** | [01](sentences/2026/01.md) · [02](sentences/2026/02.md) · [03](sentences/2026/03.md) · [04](sentences/2026/04.md) · [05](sentences/2026/05.md) · [06](sentences/2026/06.md) · [07](sentences/2026/07.md) · [08](sentences/2026/08.md) · [09](sentences/2026/09.md) · [10](sentences/2026/10.md) | 289 |
+| **2026** | [01](sentences/2026/01.md) · [02](sentences/2026/02.md) · [03](sentences/2026/03.md) · [04](sentences/2026/04.md) · [05](sentences/2026/05.md) · [06](sentences/2026/06.md) · [07](sentences/2026/07.md) · [08](sentences/2026/08.md) · [09](sentences/2026/09.md) · [10](sentences/2026/10.md) · [11](sentences/2026/11.md) | 334 |
 | **2025** | [01](sentences/2025/01.md) · [02](sentences/2025/02.md) · [03](sentences/2025/03.md) · [04](sentences/2025/04.md) · [05](sentences/2025/05.md) · [06](sentences/2025/06.md) · [07](sentences/2025/07.md) · [08](sentences/2025/08.md) · [09](sentences/2025/09.md) · [10](sentences/2025/10.md) · [11](sentences/2025/11.md) · [12](sentences/2025/12.md) | 365 |
 | **2024** | [01](sentences/2024/01.md) · [02](sentences/2024/02.md) · [03](sentences/2024/03.md) · [04](sentences/2024/04.md) · [05](sentences/2024/05.md) · [06](sentences/2024/06.md) · [07](sentences/2024/07.md) · [08](sentences/2024/08.md) · [09](sentences/2024/09.md) · [10](sentences/2024/10.md) · [11](sentences/2024/11.md) · [12](sentences/2024/12.md) | 366 |
 | **2023** | [01](sentences/2023/01.md) · [02](sentences/2023/02.md) · [03](sentences/2023/03.md) · [04](sentences/2023/04.md) · [05](sentences/2023/05.md) · [06](sentences/2023/06.md) · [07](sentences/2023/07.md) · [08](sentences/2023/08.md) · [09](sentences/2023/09.md) · [10](sentences/2023/10.md) · [11](sentences/2023/11.md) · [12](sentences/2023/12.md) | 365 |
 | **2022** | [01](sentences/2022/01.md) · [02](sentences/2022/02.md) · [03](sentences/2022/03.md) · [04](sentences/2022/04.md) · [05](sentences/2022/05.md) · [06](sentences/2022/06.md) · [07](sentences/2022/07.md) · [08](sentences/2022/08.md) · [09](sentences/2022/09.md) · [10](sentences/2022/10.md) · [11](sentences/2022/11.md) · [12](sentences/2022/12.md) | 365 |
-| **合计** | 58 个月 | **1750** |
+| **合计** | 59 个月 | **1795** |
 <!-- ARCHIVE:END -->
 
 ## 📂 目录结构
